@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NK7 Study Abroad Overseas</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <div class="logo">
+        <img src="log.jpeg" alt="NK7 Logo" />
+      </div>
+
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="cta">
+        <button onclick="openAdmissionForm()">Get in Touch</button>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="hero-text">
+          <h1>Welcome to NK7 Study Abroad Overseas</h1>
+          <p class="subtitle">Your journey to global education starts here!</p>
+          <p>
+            From career counselling to visa approval, we ensure a smooth and
+            hassle-free journey for students aiming for international education.
+          </p>
+          <button class="book-btn" onclick="openForm()">
+            Book Free Counselling
+          </button>
+        </div>
+
+        <div class="hero-image">
+          <img src="About.jpeg" alt="Study Abroad Illustration" />
+        </div>
+      </section>
+
+      <section id="about">
+        <div class="about-container">
+          <div class="about-text">
+            <h1>Why Choose Us?</h1>
+
+            <p>
+              <strong
+                >Guiding You at Every Step of Your Study Abroad Journey</strong
+              >
+            </p>
+            <p>
+              We provide expert guidance and work with top universities across
+              USA, UK, Australia, Canada, Ireland, New Zealand, and Europe.
+            </p>
+
+            <h2>One-Stop Solution</h2>
+            <p>
+              We handle everything from course selection to visa processing.
+            </p>
+
+            <h2>Personalized Guidance</h2>
+            <p>We tailor our counselling based on your goals and profile.</p>
+
+            <h2>Scholarship Support</h2>
+            <p>We help you secure scholarships and financial aid.</p>
+
+            <h2>Visa Assistance</h2>
+            <p>Complete support for documentation and approvals.</p>
+
+            <h2>Our Goal</h2>
+            <p>To become a trusted overseas education consultancy.</p>
+
+            <h2>Our Vision</h2>
+            <p>To inspire students to achieve global careers.</p>
+
+            <h2>Our Mission</h2>
+            <p>Deliver end-to-end personalized guidance.</p>
+          </div>
+
+          <div class="about-image">
+            <img src="choose.jpeg" alt="Consultation" class="main-img" />
+            <img src="students.jpeg" alt="Students" class="bottom-img" />
+          </div>
+        </div>
+      </section>
+
+      <section id="services">
+        <h1>Our Services</h1>
+
+        <div class="services-container">
+          <div class="service-box">
+            <h3>🎓 Education Counselling</h3>
+            <p>Personalized guidance to choose the right course.</p>
+          </div>
+
+          <div class="service-box">
+            <h3>🏫 University Shortlisting</h3>
+            <p>Best universities based on your profile and budget.</p>
+          </div>
+
+          <div class="service-box">
+            <h3>📄 Admissions Assistance</h3>
+            <p>Complete application and documentation support.</p>
+          </div>
+
+          <div class="service-box">
+            <h3>💼 Career Guidance</h3>
+            <p>Expert advice for global career opportunities.</p>
+          </div>
+
+          <div class="service-box">
+            <h3>💰 Loan Assistance</h3>
+            <p>Support for securing education loans.</p>
+          </div>
+
+          <div class="service-box">
+            <h3>🌍 Visa Assistance</h3>
+            <p>Step-by-step visa application support.</p>
+          </div>
+
+          <div class="service-box">
+            <h3>✈️ Pre-Departure</h3>
+            <p>Travel, accommodation & settlement guidance.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h1>Contact Us</h1>
+
+        <address>
+          <p><strong>Address:</strong> Guntur, Andhra Pradesh</p>
+          <p>
+            <strong>Phone:</strong>
+            <a href="tel:+919493937646">+91 9493937646</a>,
+            <a href="tel:+916309767665">+91 6309767665</a>
+          </p>
+          <p>
+            <strong>Email:</strong>
+            <a href="mailto:support@nk7studyabroadoverseas.com">
+              support@nk7studyabroadoverseas.com
+            </a>
+          </p>
+        </address>
+
+        <div class="social-icons">
+          <a href="https://www.instagram.com/" target="_blank">
+            <img src="instalogo.png" alt="Instagram" />
+          </a>
+          <a href="https://www.linkedin.com/" target="_blank">
+            <img src="linkedinlogo.png" alt="LinkedIn" />
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 NK7 Study Abroad Overseas. All Rights Reserved.</p>
+    </footer>
+
+    <div id="formPopup" class="popup">
+      <div class="popup-content">
+        <span class="close-btn" onclick="closeForm()">&times;</span>
+
+        <h2>Book Free Counselling</h2>
+
+        <form
+          action="https://formsubmit.co/support@nk7studyabroadoverseas.com"
+          method="POST"
+        >
+          <input
+            type="hidden"
+            name="_subject"
+            value="New Counselling Form Submission"
+          />
+          <input type="hidden" name="_captcha" value="false" />
+
+          <input type="text" name="name" placeholder="Full Name" required />
+          <input type="email" name="email" placeholder="Email" required />
+          <input type="tel" name="phone" placeholder="Phone Number" required />
+
+          <select name="country" required>
+            <option value="">Select Country</option>
+            <option>USA</option>
+            <option>UK</option>
+            <option>Canada</option>
+            <option>Australia</option>
+          </select>
+
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
