@@ -1,124 +1,123 @@
 body {
-    margin: 0;
-    font-family: Arial;
-    background-color: white;
-    color: black;
+  margin: 0;
+  font-family: Arial;
+  background-color: white;
+  color: black;
 }
 
 /* Navbar */
 header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 20px 60px;
-    background-color: white;
-    border-bottom: 1px solid #ddd;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background-color: white;
+  border-bottom: 1px solid #ddd;
 }
 
 .logo img {
-    height: 200px;
+  height: 200px;
 }
 
 nav ul {
-    display: flex;
-    list-style: none;
-    gap: 100px;
-    font-size: 25px;
+  display: flex;
+  list-style: none;
+  gap: 100px;
+  font-size: 25px;
 }
 
 nav a {
-    text-decoration: none;
-    color: black;
-    font-weight: bold;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
 }
 
 /* Button */
 .cta button {
-    background: darkblue;
-    color: white;
-    padding: 15px 20px;
-    border: none;
-    cursor: pointer;
-    border-radius: 5px;
+  background: darkblue;
+  color: white;
+  padding: 15px 20px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
 }
 
 /* HERO SECTION */
 .hero {
-    padding: 100px 80px;
-    text-align: left;
+  padding: 100px 80px;
+  text-align: left;
 }
 
 .subtitle {
-    font-size: 50px;
-    margin-top: 30px;
+  font-size: 50px;
+  margin-top: 30px;
 }
 
 /* Book Button */
 .book-btn {
-    margin-top: 50px;
-    padding: 15px 30px;
-    background-color: darkblue;
-    color: white;
-    border: none;
-    cursor: pointer;
-    border-radius: 10px;
+  margin-top: 50px;
+  padding: 15px 30px;
+  background-color: darkblue;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 10px;
 }
 
 .hero {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 100px;
 }
 
 /* Left */
 .hero-text {
-    width: 50%;
+  width: 50%;
 }
 
 .hero-text h1 {
-    color: darkblue;
+  color: darkblue;
 }
-
 
 /* Right Image */
 .hero-image {
-    width: 45%;
+  width: 45%;
 }
 
 .hero-image img {
-    width: 100%;
-    border-radius: 10px;
+  width: 100%;
+  border-radius: 10px;
 }
 
 /* Sections */
 .section {
-    padding: 90px 60px;
-    text-align: left;
+  padding: 90px 60px;
+  text-align: left;
 }
 
 h1 {
-    color: darkblue;
+  color: darkblue;
 }
 
 .subtitle {
-    font-size: 30px;
-    margin-top: 20px;
+  font-size: 30px;
+  margin-top: 20px;
 }
 
 /* Book Button */
 .book-btn {
-    margin-top: 50px;
-    padding: 15px 30px;
-    background-color: darkblue;
-    color: white;
-    border: none;
-    cursor: pointer;
-    border-radius: 10px;
+  margin-top: 50px;
+  padding: 15px 30px;
+  background-color: darkblue;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 10px;
 }
 
 .book-btn:hover {
-    background-color: navy;
+  background-color: navy;
 }
 
 #about {
@@ -140,33 +139,29 @@ h1 {
 .about-image {
   width: 80%;
   display: flex;
-  flex-direction: column; 
+  flex-direction: column;
   gap: 200px;
 }
 .main-img {
-    width: 110%;
-    border-radius: 900px; /* oval shape */
+  width: 110%;
+  border-radius: 900px; /* oval shape */
 }
 
 /* BOTTOM IMAGE */
 .bottom-img {
-    width: 100%;
-    border-radius: 10px;
+  width: 100%;
+  border-radius: 10px;
 }
-
 
 #about h1 {
   font-size: 36px;
   margin-bottom: 10px;
 }
 
-
 #about p {
   line-height: 1.6;
   margin-top: 10px;
 }
-
-
 
 #services {
   padding: 50px;
@@ -189,7 +184,7 @@ h1 {
   background: #ecb8db;
   padding: 30px;
   border-radius: 15px;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
   transition: 0.3s;
 }
 
@@ -238,22 +233,21 @@ h1 {
 }
 
 .social-icons {
-    display: flex;
-    gap: 15px;
-    margin-top: 10px;
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
 }
 
 .social-icons img {
-    width: 35px;
-    height: 35px;
-    cursor: pointer;
-    transition: 0.3s;
+  width: 35px;
+  height: 35px;
+  cursor: pointer;
+  transition: 0.3s;
 }
 
 .social-icons img:hover {
-    transform: scale(1.2);
+  transform: scale(1.2);
 }
-
 
 /* POPUP BACKGROUND */
 .popup {
@@ -263,7 +257,7 @@ h1 {
   left: 0;
   width: 100%;
   height: 100%;
-  background: rgba(0,0,0,0.6);
+  background: rgba(0, 0, 0, 0.6);
   justify-content: center;
   align-items: center;
   z-index: 1000;
@@ -329,8 +323,14 @@ h1 {
 
 /* ANIMATION */
 @keyframes fadeIn {
-  from {opacity: 0; transform: scale(0.8);}
-  to {opacity: 1; transform: scale(1);}
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
 }
 
 .popup-content label {
@@ -339,113 +339,109 @@ h1 {
   margin-top: 10px;
 }
 
-
 /* Tablets (max-width: 992px) */
 @media (max-width: 992px) {
+  header {
+    flex-direction: column;
+    padding: 20px;
+    text-align: center;
+  }
 
-    header {
-        flex-direction: column;
-        padding: 20px;
-        text-align: center;
-    }
+  nav ul {
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 20px;
+  }
 
-    nav ul {
-        flex-direction: column;
-        gap: 20px;
-        margin-top: 20px;
-    }
+  .hero {
+    flex-direction: column;
+    padding: 50px 20px;
+    text-align: center;
+  }
 
-    .hero {
-        flex-direction: column;
-        padding: 50px 20px;
-        text-align: center;
-    }
+  .hero-text {
+    width: 100%;
+  }
 
-    .hero-text {
-        width: 100%;
-    }
+  .hero-image {
+    width: 100%;
+    margin-top: 30px;
+  }
 
-    .hero-image {
-        width: 100%;
-        margin-top: 30px;
-    }
+  .about-container {
+    flex-direction: column;
+  }
 
-    .about-container {
-        flex-direction: column;
-    }
+  .about-text,
+  .about-image {
+    width: 100%;
+  }
 
-    .about-text,
-    .about-image {
-        width: 100%;
-    }
+  .about-image {
+    align-items: center;
+    gap: 30px;
+  }
 
-    .about-image {
-        align-items: center;
-        gap: 30px;
-    }
+  .main-img {
+    width: 80%;
+    border-radius: 50%;
+  }
 
-    .main-img {
-        width: 80%;
-        border-radius: 50%;
-    }
-
-    .services-container {
-        grid-template-columns: repeat(2, 1fr);
-    }
+  .services-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
-
 
 /* Mobile Devices (max-width: 576px) */
 @media (max-width: 576px) {
+  .logo img {
+    height: 80px;
+  }
 
-    .logo img {
-        height: 80px;
-    }
+  nav ul {
+    font-size: 18px;
+  }
 
-    nav ul {
-        font-size: 18px;
-    }
+  .cta button {
+    margin-top: 10px;
+    padding: 10px 15px;
+  }
 
-    .cta button {
-        margin-top: 10px;
-        padding: 10px 15px;
-    }
+  .hero {
+    padding: 30px 15px;
+  }
 
-    .hero {
-        padding: 30px 15px;
-    }
+  .hero-text h1 {
+    font-size: 22px;
+  }
 
-    .hero-text h1 {
-        font-size: 22px;
-    }
+  .subtitle {
+    font-size: 18px;
+  }
 
-    .subtitle {
-        font-size: 18px;
-    }
+  .book-btn {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
 
-    .book-btn {
-        padding: 10px 20px;
-        font-size: 14px;
-    }
+  .services-container {
+    grid-template-columns: 1fr;
+  }
 
-    .services-container {
-        grid-template-columns: 1fr;
-    }
+  .service-box {
+    padding: 20px;
+  }
 
-    .service-box {
-        padding: 20px;
-    }
+  #about {
+    padding: 20px;
+  }
 
-    #about {
-        padding: 20px;
-    }
+  #contact {
+    padding: 20px;
+    text-align: center;
+  }
 
-    #contact {
-        padding: 20px;
-        text-align: center;
-    }
-
-    .popup-content {
-        width: 90%;
-    }
+  .popup-content {
+    width: 90%;
+  }
 }
